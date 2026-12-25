@@ -118,4 +118,4 @@ Développé par Thimoute.
 
 Proposé et mis en avant par CookYourServ.
 
-Support : https://discord.gg/8DG7AsMDC
+Support : https://discord.gg/4T2pZX9kYu

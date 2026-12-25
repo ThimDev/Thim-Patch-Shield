@@ -4,7 +4,7 @@
 
 **Sauvegardes et restauration pour serveur Nova-Life.**
 
-[**Télécharger ThimPatchShield.dll**](https://github.com/ThimDev/Thim-Patch-Shield/releases/latest/download/ThimPatchShield.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
+[**Télécharger ThimPatchShield.dll**](https://github.com/ThimDev/Thim-Patch-Shield/releases/latest/download/ThimPatchShield.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/4T2pZX9kYu)
 
 </div>
 
